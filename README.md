@@ -9,7 +9,8 @@
 
 Avatar credit: <a href="https://www.pixiv.net/users/100353590">ﾏｶﾛﾈ</a>
 
-### 🎨 You Were Here — Visitor Art Gallery
+### 🎨 Fun Game — Visitor Art Gallery
+- 😄 Show your talent! Click and draw something. Just for fun！
 
 [![Visitor art gallery](./visitor-art/gallery.svg)](https://umsimonchen.github.io/umsimonchen/visitor-art/)
 
