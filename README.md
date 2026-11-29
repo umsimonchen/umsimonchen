@@ -11,7 +11,7 @@ Avatar credit: <a href="https://www.pixiv.net/users/100353590">ﾏｶﾛﾈ</a>
 
 ## 🎨 You Were Here — Visitor Art Gallery
 
-[![Visitor art gallery](./visitor-art/gallery.svg)](https://umsimonchen.github.io/umsimonchen/visitor-art/)
+[![Visitor art gallery](./visitor-art/gallery.svg)](./visitor-art/)
 
 [**Draw your own artwork →**](https://umsimonchen.github.io/umsimonchen/visitor-art/) · [All artworks](https://umsimonchen.github.io/umsimonchen/visitor-art/#gallery)
 
